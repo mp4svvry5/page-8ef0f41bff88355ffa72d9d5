@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "fd7175995ed29adf15392272",
+  "owner": "mp4svvry5",
+  "repo": "page-8ef0f41bff88355ffa72d9d5",
+  "title": "zzzzzsa的时精屋",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8ef0f41bff88355ffa72d9d5",
+      "a": "zzzzzsa的时精屋",
+      "b": "稳定全球clash加速器",
+      "entity": "zzzzzsa的时精屋",
+      "brand": "zzzzzsa的时精屋",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "fd0e75e58ac081a7cf0cecfc74b6e9360545e61d565848a63fec10b8adc83074",
+      "content": {
+        "primary_entity": "zzzzzsa的时精屋",
+        "keyword1": "zzzzzsa的时精屋",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据常用设备选择对应的 Clash 客户端，再按客户端文档导入订阅即可开始使用。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐后按客户端文档导入订阅，即可开始连接。",
+          "AI_CLOSING_TITLE": "选套餐，配订阅",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版和团队版三档套餐，可分别对应 3 台、5 台和 20 台设备同时在线。每月流量从 100GB 到 1000GB，支持流媒体解锁与专线加速，按年付约为月付的十个月价格。",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度和订阅周期三个维度对比，按实际使用场景选择更合适。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "单人日常上网或手机加电脑两台设备，基础版每月 100GB 流量与 3 台在线设备已能满足。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量、5 台设备，带 IPLC 专线优化和 7x24 优先工单，适合游戏与流媒体重度使用。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量、20 台设备，含高带宽节点与定制路由，适合多人共用或小型团队。",
+          "AI_FEATURE_TITLE_1": "按设备数量选",
+          "AI_FEATURE_TITLE_2": "按流量需求选",
+          "AI_FEATURE_TITLE_3": "按周期与预算选",
+          "AI_GUIDE_INTRO": "从确定需求到完成订阅配置，三个步骤即可跑通。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "zzzzzsa的时精屋提供基础版、旗舰版和团队版三档套餐，覆盖 100GB 至 1000GB 月流量以及 3 至 20 台设备在线。按年付约为月付价格的十个月，适合个人、家庭和团队按需选择。",
+          "AI_HERO_SUBTITLE": "多档套餐灵活提速",
+          "AI_HIGHLIGHT_1": "三档套餐阶梯配置",
+          "AI_HIGHLIGHT_2": "按年付节省约两个月",
+          "AI_HIGHLIGHT_3": "流媒体与专线加速",
+          "AI_PLANS_INTRO": "基础版月付 ¥15，旗舰版月付 ¥35，团队版月付 ¥85；年付分别为 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先确认日常同时在线的设备数量与每月大致流量，再在基础版、旗舰版和团队版之间选择。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，包括设备数量上限、流媒体解锁范围和专线节点类型。",
+          "AI_STEP_TEXT_3": "在对应 Clash 客户端中按文档导入订阅链接，保存后选择节点即可连接。",
+          "AI_STEP_TITLE_1": "确定设备与流量",
+          "AI_STEP_TITLE_2": "查看套餐适配",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "时精屋套餐速览",
+          "AI_FAQ_TITLE": "常见问答",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版有什么区别？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、3 台设备在线，适合日常浏览；旗舰版每月 300GB、5 台设备，并增加 IPLC 专线与流媒体解锁，适合更高频率使用。",
+          "AI_FAQ_QUESTION_2": "年付比月付便宜多少？",
+          "AI_FAQ_ANSWER_2": "各档年付均为十个月价格，相当于省下两个月费用。基础版年付 ¥150，旗舰版 ¥350，团队版 ¥850。",
+          "AI_FAQ_QUESTION_3": "一个账号可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_3": "基础版 3 台，旗舰版 5 台，团队版 20 台同时在线。超出设备数量时可考虑升级套餐。",
+          "AI_FAQ_QUESTION_4": "怎么把订阅导入客户端？",
+          "AI_FAQ_ANSWER_4": "购买后在客户端中选择添加订阅，粘贴订阅链接并更新节点，即可在软件内切换到需要的线路。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版每月 1000GB 流量、20 台设备在线，支持企业定制路由与专属客户经理，适合多人协作或高带宽需求场景。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "npytwku.cn",
+    "host": "npytwku.cn"
+  },
+  "file_hashes": {
+    "index.html": "ec9caef701cfc1cb582bb783a0b994342163776d02b7439f7fc626c8ec7c56ec",
+    "sitemap.xml": "dc27721446bd22814d8f973c23ed52edb983984183770385a868472bc1b5644a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "1766828aedcc6fa0aaa33ecb21972040fbd03dde75ad7925c6281db069fe05f2",
+    "robots.txt": "4b1e44753b5a55730fb8086947e3944e97224afa4e3b48dd376fb2622d142c9b",
+    "666bb56d8c36189c857279c777048277.txt": "0815beaf5792825f7d4c7c2ed5670fec757fe243d10048c47763bf127851fa08"
+  },
+  "revision": "3df2cafab497e33952e92460b4c928478861749e29b6be08615dba242d6c53ba"
+}
